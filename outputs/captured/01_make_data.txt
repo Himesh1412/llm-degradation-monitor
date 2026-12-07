@@ -1,0 +1,25 @@
+wrote data/ : canonical + 10 development variants + 20 held-out variants, 4 groups x 450 days each
+ id    kind           cause   groups  start  end  shape  ramp_days  magnitude   recipe  in_train
+ B1  benign         traffic      all    175  181 abrupt          0        1.0        -     False
+ B2  benign     maintenance      all    210  210 abrupt          0        1.0        -     False
+ F1 failure           model      all    235  249 abrupt          0        1.0  verbose     False
+ B3  benign         holiday      all    260  266 abrupt          0        1.0        -     False
+ F2 failure       retrieval  privacy    280  339   ramp         40        1.0        -     False
+ B4  benign           input    login    300  330   ramp          5        1.0   launch     False
+ F3 failure           model      all    360  394   ramp         20        1.0    terse     False
+ F4 failure model+retrieval shipping    415  440 abrupt          0        1.0 mismatch     False
+M01  benign           input  billing     21   25 abrupt          0        1.0 monthend      True
+M02  benign           input  billing     52   53 abrupt          0        1.0 monthend      True
+M03  benign           input  billing     80   84 abrupt          0        1.0 monthend      True
+M04  benign           input  billing    111  114 abrupt          0        1.0 monthend      True
+M05  benign           input  billing    141  145 abrupt          0        1.0 monthend      True
+M06  benign           input  billing    172  175 abrupt          0        1.0 monthend     False
+M07  benign           input  billing    202  206 abrupt          0        1.0 monthend     False
+M08  benign           input  billing    233  237 abrupt          0        1.0 monthend     False
+M09  benign           input  billing    264  267 abrupt          0        1.0 monthend     False
+M10  benign           input  billing    294  298 abrupt          0        1.0 monthend     False
+M11  benign           input  billing    325  328 abrupt          0        1.0 monthend     False
+M12  benign           input  billing    355  359 abrupt          0        1.0 monthend     False
+M13  benign           input  billing    386  390 abrupt          0        1.0 monthend     False
+M14  benign           input  billing    417  418 abrupt          0        1.0 monthend     False
+M15  benign           input  billing    445  449 abrupt          0        1.0 monthend     False

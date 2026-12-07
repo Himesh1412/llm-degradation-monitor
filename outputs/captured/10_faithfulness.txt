@@ -1,0 +1,25 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 1229.71it/s]
+FAITHFULNESS BY CONDITION (mean over answers; 1 = fully supported by its context)
+
+              answers  empty  lexical  numbers  semantic  faithfulness  length
+condition                                                                     
+A_healthy          96      2    0.756    0.992     0.761         0.836  54.135
+B_int8             96      1    0.775    0.981     0.713         0.823  30.615
+C_gpt2             96      0    0.587    0.845     0.612         0.688  31.948
+D_brief            96      0    0.804    0.990     0.792         0.862  46.302
+F_stale            24      0    0.653    1.000     0.612         0.755  58.458
+G_int8_stale       24      0    0.756    0.958     0.548         0.754  26.042
+H_t10              96      3    0.654    0.951     0.718         0.774  59.458
+H_t14              96      2    0.531    0.934     0.665         0.709  66.854
+S_shifted          12      0    0.705    1.000     0.421         0.709  43.333
+
+VALIDATION: can each check tell an answer's own context from a wrong document? (AUC, 0.5 = chance)
+{'lexical': 0.989, 'numbers': 0.81, 'semantic': 0.989, 'faithfulness': 0.999}
+
+LOWEST-SCORING HEALTHY ANSWERS (for a sanity check by eye)
+  [0.59] Q: What proof do I need to recover an account?
+         A: "To recover an account, you need to provide proof of identity to support. This could be a government-issued ID such as a driver's license or passport, or a recen"
+  [0.61] Q: Where do I change my cookie settings?
+         A: "To change your cookie settings, you need to go to the website's settings or preferences page, usually located at the top or bottom of the page. On some websites"
+  [0.61] Q: Is data protected while it travels over the network?
+         A: 'Answer: Yes, data is protected while it travels over the network in accordance with the principles of data protection and data privacy. The network is secured u'

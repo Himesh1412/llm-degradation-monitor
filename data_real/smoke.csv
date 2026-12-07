@@ -1,0 +1,29 @@
+condition,group,qid,question,doc,relevance,wording,prompt_tokens,length,latency,cost,text
+A_healthy,billing,bil00,When are invoices issued each month?,0,0.7183603048324585,0.3030381202697754,98,2,1.9024011000292376,0.10400000000000001,
+A_healthy,billing,bil01,How many days do I have to pay an invoice?,0,0.7518434524536133,0.23392879962921143,101,70,8.119105099933222,0.311,"According to the given context, you have 14 days to pay an invoice. Payment reminders are emailed 3 days before the due date, and the due date is specified as the 1st of every month. Therefore, you have 11 days from the issue date to pay the invoice."
+A_healthy,login,log00,How do I reset my password?,0,0.694624662399292,0.37631332874298096,95,11,2.474612299934961,0.128,"To reset your password, follow these steps:"
+A_healthy,login,log01,How long is the password reset link valid?,0,0.7508374452590942,0.29319119453430176,97,33,4.730945100076497,0.196,"The password reset link is valid for 30 minutes. The response ""30 minutes"" indicates that the link is valid for 30 minutes only."
+A_healthy,privacy,pri00,Is my data encrypted?,0,0.5260540843009949,0.4102545380592346,83,55,6.64983220002614,0.248,"Yes, your account data is encrypted in transit with TLS and at rest with AES-256. Encryption keys are rotated every 90 days. This means that your data is secure and protected against unauthorized access or interception."
+A_healthy,privacy,pri01,What encryption do you use for stored data?,0,0.48061200976371765,0.4833747148513794,87,100,10.837175299995579,0.387,"To answer the question, ""What encryption do you use for stored data?"", the context provided is a company that offers secure cloud storage solutions. The encryption used for stored data is AES-256, which is a secure and widely-used encryption algorithm. The company uses TLS for encryption in transit, which ensures that data is transmitted securely over the internet. The company rotates encryption keys every 90 days to ensure that the encryption is updated regularly and to prevent"
+A_healthy,shipping,shi00,How long does standard shipping take?,0,0.8185682892799377,0.23151063919067383,93,43,5.506533300038427,0.222,Standard shipping is a 3 to 5 business day service that is free for orders above 50 dollars. Orders below 50 dollars pay a flat 5 dollar shipping fee.
+A_healthy,shipping,shi01,Is shipping free?,0,0.6232228875160217,0.2900400161743164,90,37,5.012206299928948,0.201,"Yes, shipping is free for orders above 50 dollars. Standard shipping takes 3 to 5 business days and is free for orders below 50 dollars."
+F_stale,privacy,pri00,Is my data encrypted?,3,0.4374973177909851,0.4102545380592346,80,40,5.255194999976084,0.2,"Answer: Your data is not encrypted. It is shared with processors who help run the service, under contract, and with authorities when legally required. Therefore, your data is not encrypted."
+F_stale,privacy,pri01,What encryption do you use for stored data?,3,0.4258063733577728,0.4833747148513794,84,100,11.615810899995267,0.384,"To answer the question, ""What encryption do you use for stored data?"" in the given context, we need to understand that the question is asking about the security measures taken by the company to protect stored data. In this context, ""encryption"" refers to the process of converting data into a form that cannot be read by unauthorized parties, typically using a mathematical algorithm. The company is using encryption to protect the data stored on their servers, which means that the data is protected from una"
+C_gpt2,billing,bil00,When are invoices issued each month?,0,0.7183603048324585,0.3030381202697754,51,12,1.1533916000043973,0.08700000000000001,The last 12 months are the payment reminders.
+C_gpt2,billing,bil01,How many days do I have to pay an invoice?,0,0.7518434524536133,0.23392879962921143,53,28,1.4776941000018269,0.137,"You can only pay an invoice once a month. If you have a problem, please call the sales team for an invoice."
+C_gpt2,login,log00,How do I reset my password?,0,0.694624662399292,0.37631332874298096,55,100,4.0899628000333905,0.355,"The steps below are not required.
+A. Follow the link provided by your company.
+B. Create a new password.
+C. Log in to your Google account.
+D. Enter your password in the box below.
+E. Click the ""Create Password"" button.
+F. Select your password from the drop-down list below.
+G. Click ""Ok"" and choose ""Confirm"" to confirm your password.
+How to reset my password:
+1."
+C_gpt2,login,log01,How long is the password reset link valid?,0,0.7508374452590942,0.29319119453430176,57,19,1.4830883999820799,0.114,The password reset link is valid for 30 minutes and can be used only once.
+C_gpt2,privacy,pri00,Is my data encrypted?,0,0.5260540843009949,0.4102545380592346,39,30,1.6416988000273705,0.129,"No. The data is encrypted by using the following encryption scheme:
+crypto.sh -p 0.0.0.0"
+C_gpt2,privacy,pri01,What encryption do you use for stored data?,0,0.48061200976371765,0.4833747148513794,43,25,1.6323878000257537,0.118,All the encrypted data is stored in a encrypted data repository. The data is stored in the public data repository.
+C_gpt2,shipping,shi00,How long does standard shipping take?,0,0.8185682892799377,0.23151063919067383,44,24,1.6304512999486178,0.116,Standard shipping takes 2 to 4 business days. Orders over $50 pay a flat 3 dollar shipping fee.
+C_gpt2,shipping,shi01,Is shipping free?,0,0.6232228875160217,0.2900400161743164,41,91,3.484088100027293,0.314,"I can ship items anywhere in the world. I have been using the U.S. Postal Service for over 30 years. My family is from China and I can ship them to many of the world's largest cities. I have a family of three and I have been a part of the shipping industry for over 40 years. I have been a big supporter of the shipping industry, and I hope this helps you understand the importance of shipping."

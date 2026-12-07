@@ -1,0 +1,25 @@
+RUN  retrieval / large / seed 3
+Injected at window 180: retrieval drift in login
+------------------------------------------------------------------------
+RESULT: DETECTED, cause CORRECT
+  first alert: window 182 (2 windows after the injection), group 'login'
+  before the injection (windows 150-179): no alerts
+
+How far each group moved.  score/line: 1.0 = exactly on the alert line, above 1 = abnormal.
+An alert needs the score to stay above the line for 3 windows in a row (one spike is not enough).
+  group      peak before  peak after     longest streak above line   alerted?
+                                            before     after
+  billing           1.43        1.25             1         1   no
+  login             1.36        4.14             1        67   yes, window 182
+  privacy           1.61        2.23             1         1   no
+  shipping          1.53        0.96             1         0   no
+
+Which signals drove the score (checked at window 187, share of the score):
+  login     relevance 99%  length 0%  latency 0%  cost 1%
+  reasoning: relevance dropped in login -> retrieval drift (or input drift if the wording also moved)
+
+Cause named by the system: retrieval drift (reference material went stale)
+True cause:                retrieval drift (reference material went stale)
+
+OUTCOME: OK
+saved outputs/run_retrieval_large_3.png

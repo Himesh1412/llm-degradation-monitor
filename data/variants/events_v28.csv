@@ -1,0 +1,24 @@
+id,kind,cause,groups,start,end,start_date,end_date,shape,ramp_days,magnitude,recipe,in_train,note
+B1,benign,traffic,all,172,178,2025-06-27,2025-07-03,abrupt,0,0.798,-,False,"flash-sale traffic surge: requests x2.2, latency rises with load"
+B2,benign,maintenance,all,209,209,2025-08-03,2025-08-03,abrupt,0,1.044,-,False,one-day planned maintenance: latency x3 in every group
+F1,failure,model,all,237,251,2025-08-31,2025-09-14,abrupt,0,1.034,verbose,False,vendor swaps the model behind the API (answers get longer and pricier); rolled back after 15 days
+B3,benign,holiday,all,261,267,2025-09-24,2025-09-30,abrupt,0,1.09,-,False,"holiday week: traffic x0.4, so every daily number is noisier"
+F2,failure,retrieval,shipping,278,337,2025-10-11,2025-12-09,ramp,40,1.287,-,False,knowledge base goes stale: relevance decays over 40 days until the index is rebuilt
+B4,benign,input,login,299,329,2025-11-01,2025-12-01,ramp,5,0.876,launch,False,"product launch: customers ask new kinds of questions, wording shifts for a month"
+F3,failure,model,all,364,398,2026-01-05,2026-02-08,ramp,20,0.964,terse,False,"canary rollout of a terser model: share of traffic ramps up over 20 days, then rolled back"
+F4,failure,model+retrieval,shipping,414,439,2026-02-24,2026-03-21,abrupt,0,0.829,verbose,False,"prompt change (longer answers, same bill) while the shipping index is stale at the same time"
+M01,benign,input,billing,21,25,2025-01-27,2025-01-31,abrupt,0,1.0,monthend,True,month-end billing questions: billing traffic x1.6 and wording shifts
+M02,benign,input,billing,52,53,2025-02-27,2025-02-28,abrupt,0,1.0,monthend,True,month-end billing questions: billing traffic x1.6 and wording shifts
+M03,benign,input,billing,80,84,2025-03-27,2025-03-31,abrupt,0,1.0,monthend,True,month-end billing questions: billing traffic x1.6 and wording shifts
+M04,benign,input,billing,111,114,2025-04-27,2025-04-30,abrupt,0,1.0,monthend,True,month-end billing questions: billing traffic x1.6 and wording shifts
+M05,benign,input,billing,141,145,2025-05-27,2025-05-31,abrupt,0,1.0,monthend,True,month-end billing questions: billing traffic x1.6 and wording shifts
+M06,benign,input,billing,172,175,2025-06-27,2025-06-30,abrupt,0,1.0,monthend,False,month-end billing questions: billing traffic x1.6 and wording shifts
+M07,benign,input,billing,202,206,2025-07-27,2025-07-31,abrupt,0,1.0,monthend,False,month-end billing questions: billing traffic x1.6 and wording shifts
+M08,benign,input,billing,233,237,2025-08-27,2025-08-31,abrupt,0,1.0,monthend,False,month-end billing questions: billing traffic x1.6 and wording shifts
+M09,benign,input,billing,264,267,2025-09-27,2025-09-30,abrupt,0,1.0,monthend,False,month-end billing questions: billing traffic x1.6 and wording shifts
+M10,benign,input,billing,294,298,2025-10-27,2025-10-31,abrupt,0,1.0,monthend,False,month-end billing questions: billing traffic x1.6 and wording shifts
+M11,benign,input,billing,325,328,2025-11-27,2025-11-30,abrupt,0,1.0,monthend,False,month-end billing questions: billing traffic x1.6 and wording shifts
+M12,benign,input,billing,355,359,2025-12-27,2025-12-31,abrupt,0,1.0,monthend,False,month-end billing questions: billing traffic x1.6 and wording shifts
+M13,benign,input,billing,386,390,2026-01-27,2026-01-31,abrupt,0,1.0,monthend,False,month-end billing questions: billing traffic x1.6 and wording shifts
+M14,benign,input,billing,417,418,2026-02-27,2026-02-28,abrupt,0,1.0,monthend,False,month-end billing questions: billing traffic x1.6 and wording shifts
+M15,benign,input,billing,445,449,2026-03-27,2026-03-31,abrupt,0,1.0,monthend,False,month-end billing questions: billing traffic x1.6 and wording shifts

@@ -1,0 +1,56 @@
+TRAINING (healthy days 0-149 only)
+group     PCA parts kept  PCA alert line  CUSUM charts
+billing   3               1.16            8
+login     2               1.19            8
+privacy   2               1.08            8
+shipping  2               1.13            8
+autoencoder overfitting check (1.0 = none): 0.94
+
+ALERT LOG  (days 150-449, one line per alert episode)
+day         groups                  fired by      label read at cause named
+Jul 07 d182 all four                AE+CUSUM+PCA  d187          model
+            billing    signals: latency 99%  faithfulness 1%  relevance 0%
+            login      signals: latency 100%  relevance 0%  length 0%
+            answer key: R1 model (failure), days 180-199
+Aug 25 d231 privacy                 AE+CUSUM+PCA  d236          retrieval
+            privacy    signals: relevance 88%  cost 7%  length 5%
+            answer key: R2 retrieval (failure), days 230-259
+Oct 15 d282 all four                AE+CUSUM+PCA  d287          model
+            billing    signals: latency 70%  faithfulness 25%  cost 5%
+            login      signals: latency 90%  faithfulness 10%  relevance 0%
+            answer key: R3 model (failure), days 280-294
+Nov 24 d322 privacy,shipping        AE+CUSUM+PCA  d327          model
+            privacy    signals: length 67%  faithfulness 22%  cost 11%
+            shipping   signals: length 100%  relevance 0%  latency 0%
+            answer key: R4 model (failure), days 320-349
+Jan 13 d372 login                   AE+CUSUM+PCA  d377          input
+            login      signals: relevance 100%  length 0%  latency 0%
+            answer key: R5 input (benign), days 370-399
+Mar 04 d422 all four                AE+CUSUM+PCA  d427          model+retrieval
+            billing    signals: latency 98%  faithfulness 2%  relevance 0%
+            login      signals: latency 100%  relevance 0%  length 0%
+            answer key: R6 model+retrieval (failure), days 420-440
+
+SCOREBOARD vs the answer key
+====================================================================================================
+CANONICAL DATASET  (training = days 0-149, evaluation = days 150-449)
+====================================================================================================
+
+FAILURES - the monitor should alert and name the cause
+
+id  true cause       groups    days      first alert     result                          named           alerts after fix
+R1  model            all       180-199   Jul 07 (+2d)    DETECTED, cause CORRECT         model           stopped at once
+R2  retrieval        privacy   230-259   Aug 25 (+1d)    DETECTED, cause CORRECT         retrieval       stopped at once
+R3  model            all       280-294   Oct 15 (+2d)    DETECTED, cause CORRECT         model           stopped at once
+R4  model            all       320-349   Nov 24 (+2d)    DETECTED, cause CORRECT         model           stopped at once
+R6  model+retrieval  privacy   420-440   Mar 04 (+2d)    DETECTED, cause CORRECT         model+retrieval stopped at once
+
+BENIGN EVENTS - alarming-looking but not faults; quiet is best, 'explained as input' is acceptable
+
+id  type         groups    days      outcome
+R5  input        login     370-399   explained as input
+
+FALSE ALARMS in quiet periods (alerts no event explains): 0 episode(s) over 159 quiet days
+   Jan 13 (day 372) login                    near: R5               named: input                  explained as input - fine
+
+Share of windows in the borderline band (would go to the autoencoder): 32.2%

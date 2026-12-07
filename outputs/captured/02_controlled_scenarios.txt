@@ -1,0 +1,31 @@
+ scenario   size  runs  detect%  delay(med)  exact%  missed%  spurious%  unexplained%  clean_alarm%  wrong_grp%  to_AE%
+     none      -    20      NaN         NaN   100.0      0.0        0.0           0.0           0.0         0.0     5.7
+    input  small    20      NaN         NaN    30.0     70.0        0.0           0.0           0.0         0.0     5.7
+    input medium    20      NaN         NaN    90.0      0.0       10.0           0.0           0.0         0.0     5.7
+    input  large    20      NaN         NaN   100.0      0.0        0.0           0.0           0.0         0.0     5.7
+    model  small    20     30.0        23.0     5.0     95.0        0.0          25.0           0.0         0.0     5.7
+    model medium    20     70.0        15.5    50.0     50.0        0.0          20.0           0.0         0.0     5.7
+    model  large    20    100.0         2.0   100.0      0.0        0.0           0.0           0.0         0.0     5.7
+retrieval  small    20     10.0        15.5    10.0     90.0        0.0           0.0           0.0         0.0     5.7
+retrieval medium    20     65.0        14.0    60.0     40.0        0.0           5.0           0.0         0.0     5.7
+retrieval  large    20    100.0         2.0   100.0      0.0        0.0           0.0           0.0         0.0     5.7
+     both  small    20     40.0        18.0     5.0     95.0        0.0          25.0           0.0         0.0     5.7
+     both medium    20     95.0         7.0    45.0     55.0        0.0           5.0           0.0         0.0     5.7
+     both  large    20    100.0         2.0    90.0     10.0        0.0           0.0           0.0         0.0     5.7
+  gradual  small    20     10.0        56.0     0.0    100.0        0.0          10.0           0.0         0.0     5.7
+  gradual medium    20     50.0        49.5    25.0     75.0        0.0          25.0           0.0         0.0     5.7
+  gradual  large    20    100.0        41.5    70.0     30.0        0.0          30.0           0.0         0.0     5.7
+
+How to read the table (each row = one scenario and failure size, averaged over all seeds)
+  detect%       share of runs where a real failure was caught            - want high
+  delay(med)    windows between the injection and the first alert        - want low
+  exact%        share of runs where the cause named = the true cause     - want high
+  missed%       share of runs where a true cause was not named           - want low
+  spurious%     share of runs where a WRONG cause was named             - want low
+  unexplained%  share of runs with an alert but no cause named           - want low (not a wrong claim)
+  clean_alarm%  runs with a false alert BEFORE any injection             - want 0
+  wrong_grp%    retrieval runs where an alert fired in the wrong group   - want 0
+  to_AE%        share of windows that would go to the autoencoder        - about 5% by design
+Check first: the 'none' row (must stay quiet) and the 'input' rows (a harmless shift must not raise a fault).
+
+router check: {'correct_group': 0.985, 'seen_topic_flagged_new': 0.015, 'new_topic_flagged_new': 1.0}

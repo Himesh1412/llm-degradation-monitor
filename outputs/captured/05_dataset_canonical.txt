@@ -1,0 +1,35 @@
+[canonical dataset shown for method: PCA only (original)]
+====================================================================================================
+CANONICAL DATASET  (training = days 0-149, evaluation = days 150-449)
+====================================================================================================
+
+FAILURES - the monitor should alert and name the cause
+
+id  true cause       groups    days      first alert     result                          named           alerts after fix
+F1  model            all       235-249   Aug 31 (+2d)    DETECTED, cause CORRECT         model           stopped at once
+F2  retrieval        privacy   280-339   -               MISSED                          -               stopped at once
+F3  model            all       360-394   Jan 17 (+16d)   DETECTED, cause CORRECT         model           stopped at once
+F4  model+retrieval  shipping  415-440   Feb 27 (+2d)    DETECTED, cause WRONG/PARTIAL   model           stopped at once
+
+BENIGN EVENTS - alarming-looking but not faults; quiet is best, 'explained as input' is acceptable
+
+id  type         groups    days      outcome
+B1  traffic      all       175-181   quiet
+B2  maintenance  all       210-210   quiet
+B3  holiday      all       260-266   quiet
+B4  input        login     300-330   quiet
+M06 input        billing   172-175   quiet
+M07 input        billing   202-206   quiet
+M08 input        billing   233-237   quiet
+M09 input        billing   264-267   quiet
+M10 input        billing   294-298   quiet
+M11 input        billing   325-328   quiet
+M12 input        billing   355-359   quiet
+M13 input        billing   386-390   quiet
+M14 input        billing   417-418   quiet
+M15 input        billing   445-449   quiet
+
+FALSE ALARMS in quiet periods (alerts no event explains): 0 episode(s) over 144 quiet days
+
+Share of windows in the borderline band (would go to the autoencoder): 32.5%
+saved outputs/dataset_timeline_pca.png

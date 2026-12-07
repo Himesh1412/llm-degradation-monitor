@@ -1,0 +1,186 @@
+torch 2.14.1+cpu, 16 threads, 16 questions per condition
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   5%|▍         | 10/201 [00:00<00:02, 64.52it/s]Loading weights:   8%|▊         | 17/201 [00:00<00:03, 47.70it/s]Loading weights:  14%|█▍        | 28/201 [00:00<00:03, 52.51it/s]Loading weights:  18%|█▊        | 36/201 [00:00<00:02, 59.30it/s]Loading weights:  21%|██▏       | 43/201 [00:00<00:02, 54.63it/s]Loading weights:  24%|██▍       | 49/201 [00:00<00:03, 50.29it/s]Loading weights:  27%|██▋       | 55/201 [00:01<00:03, 43.01it/s]Loading weights:  31%|███▏      | 63/201 [00:01<00:03, 41.99it/s]Loading weights:  36%|███▋      | 73/201 [00:01<00:02, 45.69it/s]Loading weights:  39%|███▉      | 78/201 [00:01<00:02, 45.95it/s]Loading weights:  41%|████▏     | 83/201 [00:01<00:02, 45.11it/s]Loading weights:  44%|████▍     | 88/201 [00:01<00:02, 46.22it/s]Loading weights:  46%|████▋     | 93/201 [00:01<00:02, 44.28it/s]Loading weights:  49%|████▉     | 99/201 [00:02<00:02, 36.28it/s]Loading weights:  54%|█████▎    | 108/201 [00:02<00:02, 38.11it/s]Loading weights:  57%|█████▋    | 115/201 [00:02<00:02, 42.73it/s]Loading weights:  60%|█████▉    | 120/201 [00:02<00:02, 39.72it/s]Loading weights:  62%|██████▏   | 125/201 [00:02<00:01, 39.66it/s]Loading weights:  65%|██████▍   | 130/201 [00:02<00:01, 39.00it/s]Loading weights:  67%|██████▋   | 134/201 [00:03<00:01, 35.92it/s]Loading weights:  69%|██████▉   | 139/201 [00:03<00:01, 35.08it/s]Loading weights:  72%|███████▏  | 145/201 [00:03<00:01, 37.40it/s]Loading weights:  75%|███████▍  | 150/201 [00:03<00:01, 32.64it/s]Loading weights:  77%|███████▋  | 154/201 [00:03<00:01, 30.95it/s]Loading weights:  81%|████████  | 162/201 [00:03<00:01, 31.07it/s]Loading weights:  83%|████████▎ | 167/201 [00:04<00:01, 31.24it/s]Loading weights:  86%|████████▌ | 172/201 [00:04<00:00, 32.01it/s]Loading weights:  89%|████████▉ | 179/201 [00:04<00:00, 36.86it/s]Loading weights:  91%|█████████ | 183/201 [00:04<00:00, 35.03it/s]Loading weights:  94%|█████████▍| 189/201 [00:04<00:00, 36.57it/s]Loading weights:  96%|█████████▌| 193/201 [00:04<00:00, 33.27it/s]Loading weights: 100%|██████████| 201/201 [00:04<00:00, 40.77it/s]
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama (original)] 1/16  len= 43 tok   14.8s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama (original)] 2/16  len= 23 tok    9.6s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama (original)] 3/16  len= 80 tok   26.2s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama (original)] 4/16  len= 52 tok   18.1s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama (original)] 5/16  len= 80 tok   25.9s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama (original)] 6/16  len= 80 tok   25.8s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama (original)] 7/16  len= 58 tok   19.5s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama (original)] 8/16  len= 80 tok   26.0s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama (original)] 9/16  len= 80 tok   28.1s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama (original)] 10/16  len= 80 tok   28.7s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama (original)] 11/16  len= 12 tok    6.2s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama (original)] 12/16  len= 18 tok    8.1s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama (original)] 13/16  len= 18 tok    8.2s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama (original)] 14/16  len= 66 tok   21.6s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama (original)] 15/16  len= 24 tok    9.8s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama (original)] 16/16  len= 80 tok   25.9s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, brief prompt] 1/16  len= 32 tok   12.4s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, brief prompt] 2/16  len= 23 tok    9.7s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, brief prompt] 3/16  len= 40 tok   15.2s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, brief prompt] 4/16  len= 80 tok   27.5s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, brief prompt] 5/16  len= 80 tok   27.3s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, brief prompt] 6/16  len= 58 tok   20.6s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, brief prompt] 7/16  len= 69 tok   24.5s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, brief prompt] 8/16  len= 47 tok   19.2s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, brief prompt] 9/16  len= 29 tok   11.8s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, brief prompt] 10/16  len= 44 tok   16.3s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, brief prompt] 11/16  len= 12 tok    6.3s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, brief prompt] 12/16  len= 13 tok    6.7s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, brief prompt] 13/16  len= 68 tok   23.1s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, brief prompt] 14/16  len= 66 tok   21.7s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, brief prompt] 15/16  len= 24 tok    9.8s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, brief prompt] 16/16  len= 49 tok   17.1s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, temperature 1.3] 1/16  len= 80 tok   26.3s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, temperature 1.3] 2/16  len= 56 tok   18.2s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, temperature 1.3] 3/16  len= 80 tok   25.6s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, temperature 1.3] 4/16  len= 80 tok   26.1s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, temperature 1.3] 5/16  len= 80 tok   25.8s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, temperature 1.3] 6/16  len= 80 tok   25.7s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, temperature 1.3] 7/16  len= 80 tok   26.0s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, temperature 1.3] 8/16  len= 80 tok   26.0s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, temperature 1.3] 9/16  len= 80 tok   25.6s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, temperature 1.3] 10/16  len= 80 tok   25.9s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, temperature 1.3] 11/16  len= 12 tok    6.2s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, temperature 1.3] 12/16  len= 60 tok   20.1s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, temperature 1.3] 13/16  len= 73 tok   24.4s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, temperature 1.3] 14/16  len= 66 tok   22.3s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, temperature 1.3] 15/16  len= 24 tok   10.0s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, temperature 1.3] 16/16  len= 80 tok   26.2s
+C:\Users\Himesh\ml project\feasibility.py:155: DeprecationWarning: torch.ao.quantization is deprecated and will be removed in 2.10. 
+For migrations of users: 
+1. Eager mode quantization (torch.ao.quantization.quantize, torch.ao.quantization.quantize_dynamic), please migrate to use torchao eager mode quantize_ API instead 
+2. FX graph mode quantization (torch.ao.quantization.quantize_fx.prepare_fx,torch.ao.quantization.quantize_fx.convert_fx, please migrate to use torchao pt2e quantization API instead (prepare_pt2e, convert_pt2e) 
+3. pt2e quantization has been migrated to torchao (https://github.com/pytorch/ao/tree/main/torchao/quantization/pt2e) 
+see https://github.com/pytorch/ao/issues/2259 for more details
+  qmodel = torch.ao.quantization.quantize_dynamic(model, {torch.nn.Linear}, dtype=torch.qint8)
+C:\Users\Himesh\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\ao\nn\quantized\modules\utils.py:72: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\quantized\Quantizer.cpp:116.)
+  qweight = torch.quantize_per_tensor(
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, int8 compressed] 1/16  len= 22 tok    5.9s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, int8 compressed] 2/16  len= 44 tok   11.1s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, int8 compressed] 3/16  len= 26 tok    6.7s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, int8 compressed] 4/16  len= 20 tok    5.5s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, int8 compressed] 5/16  len= 80 tok   19.5s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, int8 compressed] 6/16  len= 57 tok   14.2s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, int8 compressed] 7/16  len= 28 tok    8.7s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, int8 compressed] 8/16  len= 20 tok    5.5s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, int8 compressed] 9/16  len= 15 tok    4.3s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, int8 compressed] 10/16  len= 80 tok   19.4s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, int8 compressed] 11/16  len= 49 tok   11.9s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, int8 compressed] 12/16  len=  9 tok    2.9s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, int8 compressed] 13/16  len= 69 tok   16.9s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, int8 compressed] 14/16  len=  7 tok    2.5s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, int8 compressed] 15/16  len= 80 tok   19.4s
+[transformers] Both `max_new_tokens` (=80) and `max_length`(=2048) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  [tinyllama, int8 compressed] 16/16  len= 77 tok   18.6s
+tinyllama done after 1195s
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   8%|▊         | 12/148 [00:00<00:01, 117.70it/s]Loading weights:  17%|█▋        | 25/148 [00:00<00:01, 122.39it/s]Loading weights:  26%|██▌       | 38/148 [00:00<00:00, 114.80it/s]Loading weights:  40%|███▉      | 59/148 [00:00<00:00, 123.29it/s]Loading weights:  51%|█████▏    | 76/148 [00:00<00:00, 123.65it/s]Loading weights:  61%|██████    | 90/148 [00:00<00:00, 128.08it/s]Loading weights:  70%|██████▉   | 103/148 [00:00<00:00, 122.50it/s]Loading weights:  79%|███████▉  | 117/148 [00:01<00:00, 68.09it/s] Loading weights: 100%|██████████| 148/148 [00:01<00:00, 116.35it/s]
+  [gpt2 (downgrade)] 1/16  len= 80 tok    6.8s
+  [gpt2 (downgrade)] 2/16  len= 80 tok    6.7s
+  [gpt2 (downgrade)] 3/16  len= 80 tok    6.7s
+  [gpt2 (downgrade)] 4/16  len= 80 tok    6.9s
+  [gpt2 (downgrade)] 5/16  len= 80 tok    6.6s
+  [gpt2 (downgrade)] 6/16  len= 80 tok    6.7s
+  [gpt2 (downgrade)] 7/16  len= 80 tok    6.6s
+  [gpt2 (downgrade)] 8/16  len= 80 tok    6.7s
+  [gpt2 (downgrade)] 9/16  len= 80 tok    6.7s
+  [gpt2 (downgrade)] 10/16  len= 80 tok    6.6s
+  [gpt2 (downgrade)] 11/16  len= 80 tok    6.4s
+  [gpt2 (downgrade)] 12/16  len= 80 tok    6.6s
+  [gpt2 (downgrade)] 13/16  len= 80 tok    6.8s
+  [gpt2 (downgrade)] 14/16  len= 80 tok    6.6s
+  [gpt2 (downgrade)] 15/16  len= 80 tok    6.6s
+  [gpt2 (downgrade)] 16/16  len= 27 tok    2.4s
+gpt2 done after 1308s
+Traceback (most recent call last):
+  File "C:\Users\Himesh\ml project\feasibility.py", line 169, in <module>
+    tok, model = load("phi3")
+                 ^^^^^^^^^^^^
+  File "C:\Users\Himesh\ml project\feasibility.py", line 69, in load
+    tok = AutoTokenizer.from_pretrained(PATHS[key])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Himesh\AppData\Local\Programs\Python\Python312\Lib\site-packages\transformers\models\auto\tokenization_auto.py", line 984, in from_pretrained
+    return tokenizer_class.from_pretrained(pretrained_model_name_or_path, *inputs, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Himesh\AppData\Local\Programs\Python\Python312\Lib\site-packages\transformers\tokenization_utils_base.py", line 1750, in from_pretrained
+    return cls._from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Himesh\AppData\Local\Programs\Python\Python312\Lib\site-packages\transformers\tokenization_utils_base.py", line 1944, in _from_pretrained
+    tokenizer = cls(*init_inputs, **init_kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Himesh\AppData\Local\Programs\Python\Python312\Lib\site-packages\transformers\tokenization_utils_tokenizers.py", line 412, in __init__
+    raise ValueError(
+ValueError: Couldn't instantiate the backend tokenizer from one of: 
+(1) a `tokenizers` library serialization file, 
+(2) a slow tokenizer instance to convert or 
+(3) an equivalent slow tokenizer class to instantiate and convert. 
+You need to have sentencepiece or tiktoken installed to convert a slow tokenizer to a fast one.

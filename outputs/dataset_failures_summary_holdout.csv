@@ -1,0 +1,5 @@
+id,cause,detect,delay,cause_correct,tail
+F1,model,100.0,2.0,100.0,0.0
+F2,retrieval,50.0,34.5,40.0,0.0
+F3,model,100.0,12.0,100.0,0.0
+F4,model+retrieval,100.0,2.0,0.0,0.0

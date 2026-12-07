@@ -1,0 +1,6 @@
+condition,answers,avg_length_tokens,avg_latency_s,sec_per_token,pct_hit_80_cap,length_shift_sigma,latency_shift_sigma,length_latency_link_break_sigma,verdict
+tinyllama (original),16,54.62,18.91,0.35,43.75,0.0,0.0,-0.0,baseline
+"tinyllama, brief prompt",16,45.88,16.83,0.37,12.5,-1.43,-1.13,2.93,borderline (2-4 sigma)
+"tinyllama, temperature 1.3",16,68.19,22.52,0.33,62.5,2.22,1.97,-2.41,borderline (2-4 sigma)
+"tinyllama, int8 compressed",16,42.69,10.81,0.25,18.75,-1.95,-4.4,-24.58,DETECTABLE (>=4 sigma)
+gpt2 (downgrade),16,76.69,6.4,0.08,93.75,3.61,-6.79,-103.95,DETECTABLE (>=4 sigma)

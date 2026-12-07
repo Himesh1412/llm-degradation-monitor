@@ -1,0 +1,28 @@
+RUN  model / large / seed 3
+Injected at window 180: model drift in all groups, recipe 'slow'
+------------------------------------------------------------------------
+RESULT: DETECTED, cause CORRECT
+  first alert: window 182 (2 windows after the injection), group 'billing'
+  before the injection (windows 150-179): no alerts
+
+How far each group moved.  score/line: 1.0 = exactly on the alert line, above 1 = abnormal.
+An alert needs the score to stay above the line for 3 windows in a row (one spike is not enough).
+  group      peak before  peak after     longest streak above line   alerted?
+                                            before     after
+  billing           1.43        5.40             1        62   yes, window 182
+  login             1.36        8.72             1        60   yes, window 182
+  privacy           1.61        6.32             1        64   yes, window 182
+  shipping          1.53        4.97             1        70   yes, window 182
+
+Which signals drove the score (checked at window 187, share of the score):
+  billing   relevance 0%  length 0%  latency 100%  cost 0%
+  login     relevance 0%  length 9%  latency 87%  cost 4%
+  privacy   relevance 0%  length 2%  latency 93%  cost 4%
+  shipping  relevance 0%  length 0%  latency 100%  cost 0%
+  reasoning: length/latency/cost moved together in 4 groups -> model drift
+
+Cause named by the system: model drift (the model itself changed)
+True cause:                model drift (the model itself changed)
+
+OUTCOME: OK
+saved outputs/run_model_large_3.png

@@ -1,0 +1,5 @@
+QUALITY-ONLY FAULTS (hidden sampling temperature raised), 10 replays, PCA method
+
+                    signals  Q1 caught%  Q1 cause%  Q1 days  Q2 caught%  Q2 cause%  Q2 days  false alarms/100d
+4 signals (no faithfulness)       100.0      100.0      2.0       100.0      100.0      2.0               0.16
+ 5 signals (+ faithfulness)       100.0      100.0      2.0       100.0      100.0      2.0               0.05

@@ -1,0 +1,9 @@
+FALSE ALARMS   false% = share of datasets where a benign event raised a fault label (want 0)
+
+             method  B1 false%  B2 false%  B3 false%  B4 false%  false alarms/100d  to 2nd look%
+PCA only (original)       50.0        0.0       35.0        0.0               0.62          32.5
+   Autoencoder only       45.0        0.0       45.0        0.0               0.62          33.5
+    PCA or AE fires       50.0        5.0       45.0        0.0               0.73          34.5
+   PCA and AE agree       45.0        0.0       35.0        0.0               0.56          31.5
+
+Autoencoder overfitting check: error on days it trained on / error on days it did not = 0.93  (1.0 = no overfitting; far below 1 = memorising)
